@@ -41,7 +41,7 @@ cd ~/basex/bin
 </source>
 The name of this database can be set in the file ''openinfoman/repo/csd_webapp_config.xqm''
 
-==Make OpenInfoMan Administrative Interface Available===
+==Make OpenInfoMan Administrative Interface Available==
 Warning: this has not user authorization at the moment and not is intended for production purposes.    
 <source lang='bash'>
 cd ~/basex/webapp
@@ -50,7 +50,7 @@ cd ~/basex/webapp/static
 ln -sf ~/openinfoman/webapp/static/*xqm .
 </source>
 
-===Following Symbolic Links==
+===Following Symbolic Links===
 By default, recent versions of Jetty do not allow following of symbolic links under the webapp/static directory.  See [https://github.com/BaseXdb/basex/issues/857 here] for more information.  To change this, edit the file ''basex/webapp/WEB-INF/web.xml''
 and add
 <source lang='xml'>
