@@ -48,7 +48,7 @@ Warning: this has not user authorization at the moment and not is intended for p
 cd ~/basex/webapp
 ln -sf ~/openinfoman/webapp/*xqm .
 cd ~/basex/webapp/static
-ln -sf ~/openinfoman/webapp/static/*xqm .
+ln -sf ~/openinfoman/webapp/static/* .
 </source>
 
 ===Following Symbolic Links===
