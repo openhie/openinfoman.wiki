@@ -32,8 +32,9 @@ ln -sf ~/openinfoman/repo/* .
 ln -sf ~/openinfoman-pr/repo/* .  #optional CRUD operations for provider directory
 </source>
 
-Note: We should figure out how to better package these files modules!
-==Creating The XML Datase==
+Note: We should figure out how to better package these files as modules!
+
+==Creating The XML Database==
 The default xml database name is 'provider_directory' and can be created by:
 <source>
 cd ~/basex/bin
@@ -90,6 +91,8 @@ mkdir -p ~/basex/resources/test_docs #likely to be deprecated
 cd ~/basex/resources/test_docs #likely to be deprecated
 ln -sf ~/openinfoman/resources/test_docs/* .
 </source>
+
+Note: We should figure out how to better package these files as modules!
 
 
 ===Updating Stored Queries===
