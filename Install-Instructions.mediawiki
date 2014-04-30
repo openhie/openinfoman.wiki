@@ -115,7 +115,7 @@ ln -sf ~/openinfoman/resources/doc_careServiceFunctions.xsl
 
 ==Accessing The OpenInfoMan Administrative Interface==
 
-Simply browse to http//localhost:8984/CSD
+Simply browse to http://localhost:8984/CSD
 
 ===Behind A Proxy?===
 Edit the file ''openinfoman/repo/csd_webapp_config.xqm'' and set the value of $csd_webconf:baseurl to be the explict url used by a remote client to access the CSD web interface
