@@ -43,7 +43,7 @@ cd ~/basex/bin
 The name of this database can be set in the file ''openinfoman/repo/csd_webapp_config.xqm''
 
 ==Make OpenInfoMan Administrative Interface Available==
-Warning: this has not user authorization at the moment and not is intended for production purposes.    
+Warning: this has no user authorization at the moment and not is intended for production purposes.    
 <source lang='bash'>
 cd ~/basex/webapp
 ln -sf ~/openinfoman/webapp/*xqm .
