@@ -26,9 +26,9 @@ git clone https://github.com/openhie/openinfoman-pr #optional CRUD operations fo
 </source>
 
 ==Link OpenInfoMan Libraries To BaseX Repository==
-<source lang='bash'>
-cd ~/basex/repo
 To Install OpenInfoMan:
+<source lang='bash'>
+cd ~/openinfoman/repo
 ~/basex/bin/basex -Vc "repo install csd_base_library.xqm"
 ~/basex/bin/basex -Vc "repo install csd_base_library_updating.xqm"
 ~/basex/bin/basex -Vc "repo install csd_base_stored_queries.xqm"
