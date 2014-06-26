@@ -40,7 +40,6 @@ To Install OpenInfoMan:
 ~/basex/bin/basex -Vc "repo install csd_merge_cached_services.xqm"
 ~/basex/bin/basex -Vc "repo install svs_load_shared_value_sets.xqm"
 ~/basex/bin/basex -Vc "repo install csd_webapp_config.xqm"
-ln -sf ~/openinfoman-pr/repo/* .  #optional CRUD operations for provider directory
 </source>
 
 Note: We should figure out how to better package these files as modules!
@@ -231,7 +230,7 @@ Click "Actions" -> "Configure Remote Directories" to point the OpenHIE HWR Manag
 <source lang='bash'>
 git clone https://github.com/openhie/openinfoman-hwr-nigeria
 cd ~/basex/repo
-ln -sf ~/openinfoman-hwr-nigeria/repo/csd_national_health_worker_registry_nigiera.xqm
+~/basex/bin/basex -Vc "REPO INSTALL  ~/openinfoman-hwr-nigeria/repo/csd_national_health_worker_registry_nigiera.xqm"
 cd ~/basex/resources/stored_query_definitions
 ln -sf ~/openinfoman-hwr-nigeria/resources/stored_query_definitions/* .
 cd ~/basex/resources/stored_updating_query_definitions/
