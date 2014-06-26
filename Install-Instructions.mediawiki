@@ -33,6 +33,7 @@ cd ~/openinfoman/repo
 ~/basex/bin/basex -Vc "repo install csd_base_library_updating.xqm"
 ~/basex/bin/basex -Vc "repo install csd_base_stored_queries.xqm"
 ~/basex/bin/basex -Vc "repo install csd_document_manager.xqm"
+~/basex/bin/basex -Vc "repo install csr_processor.xqm"
 ~/basex/bin/basex -Vc "repo install csd_load_sample_directories.xqm"
 ~/basex/bin/basex -Vc "repo install csd_query_updated_services.xqm"
 ~/basex/bin/basex -Vc "repo install csd_poll_service_directories.xqm"
