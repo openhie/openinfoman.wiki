@@ -16,6 +16,13 @@ unzip BaseX782.zip
 ===Snapshot Verison 8.0===
 Download the snapshot from http://basex.org/products/download/all-downloads/ and unzip as above
 
+===Putting the BaseX Binary in Path===
+<source lang='bash'>
+cd /usr/local/bin
+sudo ln -s ~/basex/bin/basex
+</source>
+
+
 ===Java RunTime===
 <source lang='bash'>
 sudo apt-get install default-jre openjdk-7-jre
@@ -31,18 +38,18 @@ git clone https://github.com/openhie/openinfoman-pr #optional CRUD operations fo
 To Install OpenInfoMan:
 <source lang='bash'>
 cd ~/openinfoman/repo
-~/basex/bin/basex -Vc "repo install csd_base_library.xqm"
-~/basex/bin/basex -Vc "repo install csd_base_library_updating.xqm"
-~/basex/bin/basex -Vc "repo install csd_base_stored_queries.xqm"
-~/basex/bin/basex -Vc "repo install csd_document_manager.xqm"
-~/basex/bin/basex -Vc "repo install csr_processor.xqm"
-~/basex/bin/basex -Vc "repo install csd_load_sample_directories.xqm"
-~/basex/bin/basex -Vc "repo install csd_query_updated_services.xqm"
-~/basex/bin/basex -Vc "repo install csd_poll_service_directories.xqm"
-~/basex/bin/basex -Vc "repo install csd_local_services_cache.xqm"
-~/basex/bin/basex -Vc "repo install csd_merge_cached_services.xqm"
-~/basex/bin/basex -Vc "repo install svs_load_shared_value_sets.xqm"
-~/basex/bin/basex -Vc "repo install csd_webapp_config.xqm"
+basex -Vc "repo install csd_base_library.xqm"
+basex -Vc "repo install csd_base_library_updating.xqm"
+basex -Vc "repo install csd_base_stored_queries.xqm"
+basex -Vc "repo install csd_document_manager.xqm"
+basex -Vc "repo install csr_processor.xqm"
+basex -Vc "repo install csd_load_sample_directories.xqm"
+basex -Vc "repo install csd_query_updated_services.xqm"
+basex -Vc "repo install csd_poll_service_directories.xqm"
+basex -Vc "repo install csd_local_services_cache.xqm"
+basex -Vc "repo install csd_merge_cached_services.xqm"
+basex -Vc "repo install svs_load_shared_value_sets.xqm"
+basex -Vc "repo install csd_webapp_config.xqm"
 </source>
 
 Note: We should figure out how to better package these files as modules!
@@ -50,8 +57,7 @@ Note: We should figure out how to better package these files as modules!
 ==Creating The XML Database==
 The default xml database name is 'provider_directory' and can be created by:
 <source>
-cd ~/basex/bin
-./basex -Vc "CREATE DATABASE provider_directory"
+basex -Vc "CREATE DATABASE provider_directory"
 </source>
 The name of this database can be set in the file ''openinfoman/repo/csd_webapp_config.xqm''
 
@@ -81,8 +87,7 @@ under:
 </source>
 ==Starting The BaseX Service==
 <source>
-cd ~/basex/bin
-nohup ./basexhttp &
+cd ~/basex/bin && nohup ./basexhttp &
 </source>
 
 ==Adding in Resources==
@@ -233,7 +238,7 @@ Click "Actions" -> "Configure Remote Directories" to point the OpenHIE HWR Manag
 <source lang='bash'>
 git clone https://github.com/openhie/openinfoman-hwr-nigeria
 cd ~/basex/repo
-~/basex/bin/basex -Vc "REPO INSTALL  ~/openinfoman-hwr-nigeria/repo/csd_national_health_worker_registry_nigiera.xqm"
+basex -Vc "REPO INSTALL  ~/openinfoman-hwr-nigeria/repo/csd_national_health_worker_registry_nigiera.xqm"
 cd ~/basex/resources/stored_query_definitions
 ln -sf ~/openinfoman-hwr-nigeria/resources/stored_query_definitions/* .
 cd ~/basex/resources/stored_updating_query_definitions/
