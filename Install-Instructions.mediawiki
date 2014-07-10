@@ -65,7 +65,7 @@ ln -sf ~/openinfoman/webapp/static/* .
 </source>
 
 ===Following Symbolic Links===
-By default, recent versions of Jetty do not allow following of symbolic links under the webapp/static directory.  See [https://github.com/BaseXdb/basex/issues/857 here] for more information.  To change this, edit the file ''basex/webapp/WEB-INF/web.xml''
+By default, recent versions of Jetty do not allow following of symbolic links under the webapp/static directory.  See [https://github.com/BaseXdb/basex/issues/857 here] for more information.  To change this, edit the file ''~/basex/webapp/WEB-INF/web.xml''
 and add
 <source lang='xml'>
  <init-param>
