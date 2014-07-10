@@ -31,8 +31,15 @@ sudo apt-get install default-jre openjdk-7-jre
 <source lang='bash'>
 cd ~/
 git clone https://github.com/openhie/openinfoman
-git clone https://github.com/openhie/openinfoman-pr #optional CRUD operations for provider directory
 </source>
+
+You may also want to install some of the OpenInfoMan packages:
+* https://github.com/openhie/openinfoman-hwr Health Worker Registry Library
+* https://github.com/openhie/openinfoman-csv CSV Output Adapter
+* https://github.com/openhie/openinfoman-ldif LDIF (for LDAP) Output Adapter
+* https://github.com/openhie/openinfoman-r R Stats Adapter
+* https://github.com/openhie/openinfoman-dhis DHIS Adapter
+
 
 ==Link OpenInfoMan Libraries To BaseX Repository==
 To Install OpenInfoMan:
@@ -98,7 +105,6 @@ There are resources such as stored queries, shared values sets, sample service d
 mkdir -p ~/basex/resources/stored_query_definitions
 cd ~/basex/resources/stored_query_definitions
 ln -sf ~/openinfoman/resources/stored_query_definitions/* .
-ln -sf ~/openinfoman-pr/resources/stored_query_definitions/* .  #optional
 mkdir -p ~/basex/resources/shared_value_sets
 cd ~/basex/resources/shared_value_sets
 ln -sf ~/openinfoman/resources/shared_value_sets/* .
@@ -113,13 +119,7 @@ ln -sf ~/openinfoman/resources/test_docs/* .
 Note: We should figure out how to better package these files as modules!
 
 
-===Updating Stored Queries===
-If you want to enable the stored queries with updating functions (e.g. for the CRUD operations for the provider directory) you can do so with:
-<source lang='bash'>
-mkdir -p ~/basex/resources/stored_updating_query_definitions
-cd ~/basex/resources/stored_updating_query_definitions
-ln -sf ~/openinfoman-pr/resources/stored_updating_query_definitions/* .
-</source>
+
 
 
 ===Schemas and Stylesheets===
