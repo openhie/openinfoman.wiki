@@ -18,7 +18,7 @@ Download the snapshot from http://basex.org/products/download/all-downloads/ and
 
 ===Java RunTime===
 <source lang='bash'>
-sudo apt-get install openjdk-7-jre
+sudo apt-get install default-jre openjdk-7-jre
 </source>
 ==Download OpenInfoMan Source==
 <source lang='bash'>
