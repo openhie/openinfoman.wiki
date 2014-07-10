@@ -33,14 +33,6 @@ cd ~/
 git clone https://github.com/openhie/openinfoman
 </source>
 
-You may also want to install some of the OpenInfoMan packages:
-* https://github.com/openhie/openinfoman-hwr Health Worker Registry Library
-* https://github.com/openhie/openinfoman-csv CSV Output Adapter
-* https://github.com/openhie/openinfoman-ldif LDIF (for LDAP) Output Adapter
-* https://github.com/openhie/openinfoman-r R Stats Adapter
-* https://github.com/openhie/openinfoman-dhis DHIS Adapter
-
-
 ==Link OpenInfoMan Libraries To BaseX Repository==
 To Install OpenInfoMan:
 <source lang='bash'>
@@ -59,7 +51,16 @@ basex -Vc "repo install svs_load_shared_value_sets.xqm"
 basex -Vc "repo install csd_webapp_config.xqm"
 </source>
 
-Note: We should figure out how to better package these files as modules!
+
+
+===Additional Libraries===
+You may also want to install some of the OpenInfoMan packages:
+* [https://github.com/openhie/openinfoman-hwr Health Worker Registry Library]
+* [https://github.com/openhie/openinfoman-csv CSV Output Adapter]
+* [https://github.com/openhie/openinfoman-ldif LDIF (for LDAP) Output Adapter]
+* [https://github.com/openhie/openinfoman-r R Stats Adapter]
+* [https://github.com/openhie/openinfoman-dhis DHIS Adapter]
+
 
 ==Creating The XML Database==
 The default xml database name is 'provider_directory' and can be created by:
