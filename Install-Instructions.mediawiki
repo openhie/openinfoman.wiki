@@ -53,13 +53,6 @@ basex -Vc "repo install csd_webapp_config.xqm"
 
 
 
-===Additional Libraries===
-You may also want to install some of the OpenInfoMan packages:
-* [https://github.com/openhie/openinfoman-hwr Health Worker Registry Library]
-* [https://github.com/openhie/openinfoman-csv CSV Output Adapter]
-* [https://github.com/openhie/openinfoman-ldif LDIF (for LDAP) Output Adapter]
-* [https://github.com/openhie/openinfoman-r R Stats Adapter]
-* [https://github.com/openhie/openinfoman-dhis DHIS Adapter]
 
 
 ==Creating The XML Database==
@@ -131,6 +124,15 @@ ln -sf ~/openinfoman/resources/SVS.xsd
 ln -sf ~/openinfoman/resources/CSD.xsd 
 ln -sf ~/openinfoman/resources/doc_careServiceFunctions.xsl 
 </source>
+
+===Additional Libraries===
+You may also want to install some of the OpenInfoMan packages:
+* [https://github.com/openhie/openinfoman-hwr Health Worker Registry Library]
+* [https://github.com/openhie/openinfoman-csv CSV Output Adapter]
+* [https://github.com/openhie/openinfoman-ldif LDIF (for LDAP) Output Adapter]
+* [https://github.com/openhie/openinfoman-r R Stats Adapter]
+* [https://github.com/openhie/openinfoman-dhis DHIS Adapter]
+
 
 ==Accessing The OpenInfoMan Administrative Interface==
 
