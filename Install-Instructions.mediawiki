@@ -97,6 +97,7 @@ cd ~/basex/bin && nohup ./basexhttp &
 There are resources such as stored queries, shared values sets, sample service directories and test queries that can be loaded.  
 <source lang='bash'>
 mkdir -p ~/basex/resources/stored_query_definitions
+mkdir -p ~/basex/resources/stored_updating_query_definitions
 cd ~/basex/resources/stored_query_definitions
 ln -sf ~/openinfoman/resources/stored_query_definitions/* .
 mkdir -p ~/basex/resources/shared_value_sets
