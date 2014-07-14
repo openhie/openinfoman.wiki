@@ -194,7 +194,7 @@ Download the the I2CE/iHRIS Framework as follows:
 mkdir -p ~/iHRIS
 bzr branch lp:~intrahealth+informatics/i2ce/4.2-dev I2CE
 bzr branch lp:~intrahealth+informatics/ihris-common/4.2-dev ihris-common
-bzr branch lp:~intrahealth+informatics/openhie-pr 
+bzr branch lp:openhie-pr 
 </source>
 ===Create MySQL Database===
 In mysql:
