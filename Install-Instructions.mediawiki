@@ -192,6 +192,7 @@ sudo apt-get install php5-xsl xsltproc php5-curl
 Download the the I2CE/iHRIS Framework as follows:
 <source lang='bash'>
 mkdir -p ~/iHRIS
+cd ~/iHRIS
 bzr branch lp:~intrahealth+informatics/i2ce/4.2-dev I2CE
 bzr branch lp:~intrahealth+informatics/ihris-common/4.2-dev ihris-common
 bzr branch lp:openhie-pr 
