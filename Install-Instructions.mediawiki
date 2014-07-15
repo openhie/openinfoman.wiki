@@ -224,7 +224,9 @@ adjusting the path prefix ''/home/ubuntu'' and the mysql database DSN as needed
 cd /var/www
 sudo ln -sf ~/iHRIS/openhie-pr/sites/basex/pages openhie-hwr
 </source>
-Now you site should be available at 
+'''Note:''' For Ubuntu 14.04 (and later?) the path may be ''/var/www/html''.
+
+Now your site should be available at 
  http://localhost/openhie-hwr
 The administrator username is 'i2ce_admin' and the password is same as in the MysSQL DSN
 
