@@ -134,6 +134,7 @@ You may also want to install some of the OpenInfoMan packages:
 * [https://github.com/openhie/openinfoman-ldif LDIF (for LDAP) Output Adapter]
 * [https://github.com/openhie/openinfoman-r R Stats Adapter]
 * [https://github.com/openhie/openinfoman-dhis DHIS Adapter]
+* [https://github.com/openhie/openinfoman-fhir FHIR Adapter]
 
 
 ==Accessing The OpenInfoMan Administrative Interface==
