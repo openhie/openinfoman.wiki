@@ -236,6 +236,13 @@ The administrator username is 'i2ce_admin' and the password is same as in the My
 Click "Actions" -> "Configure Remote Directories" to point the OpenHIE HWR Management Application to InfoManagers that implement the HWR CRUD Library.  By default it will look at localhost (relative to the server running the OpenHIE HWR UI) and use the connect-a-thon sample service directories.
 
 
+==Out Of Memory?==
+If you get a "java.lang.OutOfMemoryError: Java heap space" error such as:
+  https://gist.github.com/litlfred/b26e2722bb2ae23849a9
+then edit the ~/basex/bin/basexhttp file and change
+ #VM=Xmx512m
+to
+  VM="-Xms2g -Xmx2g"
 
 ==National Health Worker Registry of Nigeria (Notes)==
 
