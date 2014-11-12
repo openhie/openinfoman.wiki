@@ -11,6 +11,7 @@ If you wish to make use of stored updating xquery expressions you will need at l
 cd ~/
 wget http://files.basex.org/releases/7.8.2/BaseX782.zip
 unzip BaseX782.zip
+touch ~/basex/.basexhome
 </source>
 
 ===Snapshot Verison 8.0===
