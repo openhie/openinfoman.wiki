@@ -69,6 +69,7 @@ Warning: this has no user authorization at the moment and not is intended for pr
 <source lang='bash'>
 cd ~/basex/webapp
 ln -sf ~/openinfoman/webapp/*xqm .
+mkdir -p ~/basex/webapp/static
 cd ~/basex/webapp/static
 ln -sf ~/openinfoman/webapp/static/* .
 </source>
