@@ -153,28 +153,28 @@ Care service documents can be registered for querying.  There are three categori
 *The merged result of the caches of the remote Service Directories
 
 ===Initializing A Sample Services Directory From Disk===
-*Click on the "CSD Endpoints" Tab
+*Click on the "Server Management" Tab
 *Click on "Load and Register Sample Service Directories"
 *Click "Initialize" under the sample directory that you wish to load and register
 
 Note:  It will automatically register a loaded sample directory for querying against.  You can de-register it if desired. 
 
 ===Initializing A Remote Service Directory===
-*Click on the "CSD Endpoints" Tab
+*Click on the "Server Management" Tab
 *Click on "Register and Poll Remote Service Directories"
 *Enter in the access details for the remote directory or select one of the existing default ones.
 
 Note: The default set of remote service directories is defined under ''openinfoman/repo/csd_webapp_config.xqm''  in the $csd_webconf:remote_services variable. 
 
 ===Initializing A Merge of Cached Service Directory===
-*Click on the "CSD Endpoints" Tab
+*Click on the "Server Management" Tab
 *Click on "Register and Poll Remote Service Directories"
 *Click on "Merge Registered Documents".  At this point the merge document is registered, but empty.
 *To perform the merge, you will then need to click on "Merge services"
 
 ==Loading Stored Queries==
 By default the stored queries on disk are not made available to execute against registered documents.  To make them available:
-*Click  "CSD Enpoints" Tab
+*Click  "Server Management" Tab
 *Click "Manage Stored Queries"
 *Click "Reload stored functions from disk"
 
