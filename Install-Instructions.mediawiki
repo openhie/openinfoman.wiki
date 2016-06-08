@@ -104,6 +104,8 @@ mkdir -p ~/basex/resources/stored_query_definitions
 mkdir -p ~/basex/resources/stored_updating_query_definitions
 cd ~/basex/resources/stored_query_definitions
 ln -sf ~/openinfoman/resources/stored_query_definitions/* .
+cd ~/basex/resources/stored_updating_query_definitions
+ln -sf ~/openinfoman/resources/stored_updating_query_definitions/* .
 mkdir -p ~/basex/resources/shared_value_sets
 cd ~/basex/resources/shared_value_sets
 ln -sf ~/openinfoman/resources/shared_value_sets/* .
