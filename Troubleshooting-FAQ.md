@@ -21,6 +21,7 @@ A web server on port 8984 and 8985 (for graceful shutdown) and the database engi
 ps -ef | grep java
 ```
 
+Ensure that the ports are listening:
 ```shell
 $ sudo netstat --tcp --listening --program
 Active Internet connections (only servers)
