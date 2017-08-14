@@ -6,10 +6,10 @@ The only supported version for installation is Ubuntu 14.x. The manual installat
 
 ### Where are log files for OpenInfoMan?
 
-BaseX logs are located in /var/lib/openinfoman/data/.logs/
+BaseX logs are located in /var/log/upstart/openinfoman.log
 
 ```shell
-tail /var/lib/openinfoman/data/.logs/*
+tail -f /var/log/upstart/openinfoman.log
 ```
 
 ### What processes is OpenInfoMan running?
@@ -56,7 +56,7 @@ From [here](https://groups.google.com/forum/#!topic/provider-registry/v_SwYTYp4f
 
 If you are running OpenInfoMan using the Ubuntu packaging, you should be able to (re)load a stored function by doing the following:
 ```
-cd /var/lib/openinfoman && sudo -u oi resources/scripts/install_stored_function.php /path/to/your/stored_function.xml
+cd /var/lib/openinfoman && sudo -u oi php resources/scripts/install_stored_function.php /path/to/your/stored_function.xml
 ```
 This will result in two things:
 Installation of XQuery module that acts as a wrapper for the stored function somewhere under /var/lib/openinfoman/repo/com/github/openhie/openinfoman/stored-function.
