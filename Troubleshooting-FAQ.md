@@ -6,11 +6,12 @@ The only supported version for installation is Ubuntu 14.x. The manual installat
 
 ### Where are log files for OpenInfoMan?
 
-OpenInfoMan logs are located in /var/log/upstart/openinfoman.log
-BaseX logs are located in /var/lib/openinfoman/data/.logs/
+* OpenInfoMan logs are located in /var/log/upstart/openinfoman.log
+* BaseX logs are located in /var/lib/openinfoman/data/.logs/
 
 ```shell
 tail -f /var/log/upstart/openinfoman.log
+tail -f /var/lib/openinfoman/data/.logs/*
 ```
 
 ### What processes is OpenInfoMan running?
