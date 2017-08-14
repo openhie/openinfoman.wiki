@@ -52,14 +52,14 @@ ls
 ...
 ```
 
-* **bin** | Basex executables. The OpenInfoMan upstart script (`/etc/init/openinfoman.conf`) is a wrapper around these.
-* **data** | Database and the logs (`data/.logs/`)
-* etc | Example files from the BaseX source repository
-* **lib** | JAR files. these are declared in the Java classpath
-**repo** | The modules that are loaded and imported. This is where all modules are copied into and rewritten per their URI
-* repo-src | XQuery functions source code for OpenInfoMan GitHub repo.
-* resources | Source of OpenInfoMan GitHub repo.
-* **webapp** | RestXQ modules answering requests, making responses.
+* **bin**: Basex executables. The OpenInfoMan upstart script (`/etc/init/openinfoman.conf`) is a wrapper around these.
+* **data**: Database and the logs (`data/.logs/`)
+* etc: Example files from the BaseX source repository
+* **lib**: JAR files. these are declared in the Java classpath
+**repo**: The modules that are loaded and imported. This is where all modules are copied into and rewritten per their URI
+* repo-src: XQuery functions source code for OpenInfoMan GitHub repo.
+* resources: Source of OpenInfoMan GitHub repo.
+* **webapp**: RestXQ modules answering requests, making responses.
 
 Note: From the BaseX docs, 'If an XQuery file is specified as input for the install command, it will be parsed as XQuery library module. If parsing was successful, the module URI will be rewritten to a file path and attached with the .xqm file suffix, and the original file will be renamed and copied to that path into the repository.' What this means for 'hello, world' is that the file we create will be parsed by the BaseX standalone command and will write a series of folders and copy the file into that folder path. `/var/lib/openinfoman/repo/com/github/openhie/openinfoman` is an example of this, where the original xqm files were placed into the path created.
 
