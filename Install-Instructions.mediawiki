@@ -102,6 +102,7 @@ There are resources such as stored queries, shared values sets, sample service d
 <source lang='bash'>
 mkdir -p ~/basex/resources/stored_query_definitions
 mkdir -p ~/basex/resources/stored_updating_query_definitions
+mkdir -p ~/basex/resources/scripts
 cd ~/basex/resources/stored_query_definitions
 ln -sf ~/openinfoman/resources/stored_query_definitions/* .
 cd ~/basex/resources/stored_updating_query_definitions
@@ -115,6 +116,11 @@ ln -sf ~/openinfoman/resources/service_directories/* .
 mkdir -p ~/basex/resources/test_docs #likely to be deprecated
 cd ~/basex/resources/test_docs #likely to be deprecated
 ln -sf ~/openinfoman/resources/test_docs/* .
+cd ~/basex/resources/scripts
+ln -sf ~/openinfoman/resources/scripts/* .
+cd ~/basex
+sudo -u oi resources/scripts/install_stored_function.php resources/stored_updating_query_definitions/*.xml
+sudo -u oi resources/scripts/install_stored_function.php resources/stored_query_definitions/*.xml
 </source>
 
 Note: We should figure out how to better package these files as modules!
