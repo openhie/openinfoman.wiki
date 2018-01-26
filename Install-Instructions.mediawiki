@@ -119,6 +119,9 @@ ln -sf ~/openinfoman/resources/test_docs/* .
 cd ~/basex/resources/scripts
 ln -sf ~/openinfoman/resources/scripts/* .
 cd ~/basex
+addgroup --quiet --system oi
+useradd oi -g oi -m -s /bin/bash
+chown -R oi:oi ./
 sudo -u oi resources/scripts/install_stored_function.php resources/stored_updating_query_definitions/*.xml
 sudo -u oi resources/scripts/install_stored_function.php resources/stored_query_definitions/*.xml
 </source>
