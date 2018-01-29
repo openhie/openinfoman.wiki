@@ -122,8 +122,8 @@ cd ~/basex
 addgroup --quiet --system oi
 useradd oi -g oi -m -s /bin/bash
 chown -R oi:oi ./
-sudo -u oi resources/scripts/install_stored_function.php resources/stored_updating_query_definitions/*.xml
-sudo -u oi resources/scripts/install_stored_function.php resources/stored_query_definitions/*.xml
+sudo -u oi php resources/scripts/install_stored_function.php resources/stored_updating_query_definitions/*.xml
+sudo -u oi php resources/scripts/install_stored_function.php resources/stored_query_definitions/*.xml
 </source>
 
 Note: We should figure out how to better package these files as modules!
